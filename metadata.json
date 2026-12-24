@@ -1,0 +1,6 @@
+{
+  "name": "Isobar",
+  "description": "Live global weather telemetry with real-time conditions, atmospheric metrics, and 5-day temperature forecasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
